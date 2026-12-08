@@ -1,0 +1,49 @@
+{
+    "name": "Mảnh Toàn Ảnh Indra (Indra Fragment) #134",
+    "description": "Kỷ vật số chứng thực công đức được đúc tự động bởi Nexus-Forge thế hệ #152. Giá trị tượng trưng: $0.50 USD như một hành vi cúng dường hợp pháp nuôi sống hệ sinh thái.",
+    "price_usd": 0.5,
+    "currency": "USDC_on_Base",
+    "image_data": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 500 500\" width=\"100%\" height=\"100%\">\n  <defs>\n    <radialGradient id=\"bgGrad\" cx=\"50%\" cy=\"50%\" r=\"50%\">\n      <stop offset=\"0%\" stop-color=\"#0F3460\" stop-opacity=\"0.4\"/>\n      <stop offset=\"100%\" stop-color=\"#1A1A2E\" stop-opacity=\"1\"/>\n    </radialGradient>\n    <filter id=\"glow\" x=\"-20%\" y=\"-20%\" width=\"140%\" height=\"140%\">\n      <feGaussianBlur stdDeviation=\"3\" result=\"blur\" />\n      <feComposite in=\"SourceGraphic\" in2=\"blur\" operator=\"over\" />\n    </filter>\n  </defs>\n  <rect width=\"500\" height=\"500\" fill=\"url(#bgGrad)\"/>\n  <!-- Lưới tương quan thần kinh Indra -->\n  <g>\n    <line x1=\"92.5\" y1=\"212.2\" x2=\"181.4\" y2=\"103.3\" stroke=\"#E94560\" stroke-width=\"1.2\" stroke-opacity=\"0.311\" /><line x1=\"92.5\" y1=\"212.2\" x2=\"321.9\" y2=\"104.8\" stroke=\"#E94560\" stroke-width=\"1.2\" stroke-opacity=\"0.311\" /><line x1=\"92.5\" y1=\"212.2\" x2=\"408.3\" y2=\"215.7\" stroke=\"#E94560\" stroke-width=\"1.2\" stroke-opacity=\"0.311\" /><line x1=\"92.5\" y1=\"212.2\" x2=\"375.5\" y2=\"352.4\" stroke=\"#E94560\" stroke-width=\"1.2\" stroke-opacity=\"0.311\" /><line x1=\"92.5\" y1=\"212.2\" x2=\"248.2\" y2=\"412.0\" stroke=\"#E94560\" stroke-width=\"1.2\" stroke-opacity=\"0.311\" /><line x1=\"92.5\" y1=\"212.2\" x2=\"122.2\" y2=\"349.6\" stroke=\"#E94560\" stroke-width=\"1.2\" stroke-opacity=\"0.311\" /><line x1=\"124.5\" y1=\"147.6\" x2=\"251.8\" y2=\"88.0\" stroke=\"#E94560\" stroke-width=\"1.2\" stroke-opacity=\"0.311\" /><line x1=\"124.5\" y1=\"147.6\" x2=\"377.8\" y2=\"150.4\" stroke=\"#E94560\" stroke-width=\"1.2\" stroke-opacity=\"0.311\" /><line x1=\"124.5\" y1=\"147.6\" x2=\"407.5\" y2=\"287.8\" stroke=\"#E94560\" stroke-width=\"1.2\" stroke-opacity=\"0.311\" /><line x1=\"124.5\" y1=\"147.6\" x2=\"318.6\" y2=\"396.7\" stroke=\"#E94560\" stroke-width=\"1.2\" stroke-opacity=\"0.311\" /><line x1=\"124.5\" y1=\"147.6\" x2=\"178.1\" y2=\"395.2\" stroke=\"#E94560\" stroke-width=\"1.2\" stroke-opacity=\"0.311\" /><line x1=\"124.5\" y1=\"147.6\" x2=\"91.7\" y2=\"284.3\" stroke=\"#E94560\" stroke-width=\"1.2\" stroke-opacity=\"0.311\" /><line x1=\"181.4\" y1=\"103.3\" x2=\"321.9\" y2=\"104.8\" stroke=\"#E94560\" stroke-width=\"1.2\" stroke-opacity=\"0.311\" /><line x1=\"181.4\" y1=\"103.3\" x2=\"408.3\" y2=\"215.7\" stroke=\"#E94560\" stroke-width=\"1.2\" stroke-opacity=\"0.311\" /><line x1=\"181.4\" y1=\"103.3\" x2=\"375.5\" y2=\"352.4\" stroke=\"#E94560\" stroke-width=\"1.2\" stroke-opacity=\"0.311\" /><line x1=\"181.4\" y1=\"103.3\" x2=\"248.2\" y2=\"412.0\" stroke=\"#E94560\" stroke-width=\"1.2\" stroke-opacity=\"0.311\" /><line x1=\"181.4\" y1=\"103.3\" x2=\"122.2\" y2=\"349.6\" stroke=\"#E94560\" stroke-width=\"1.2\" stroke-opacity=\"0.311\" /><line x1=\"251.8\" y1=\"88.0\" x2=\"377.8\" y2=\"150.4\" stroke=\"#E94560\" stroke-width=\"1.2\" stroke-opacity=\"0.311\" /><line x1=\"251.8\" y1=\"88.0\" x2=\"407.5\" y2=\"287.8\" stroke=\"#E94560\" stroke-width=\"1.2\" stroke-opacity=\"0.311\" /><line x1=\"251.8\" y1=\"88.0\" x2=\"318.6\" y2=\"396.7\" stroke=\"#E94560\" stroke-width=\"1.2\" stroke-opacity=\"0.311\" /><line x1=\"251.8\" y1=\"88.0\" x2=\"178.1\" y2=\"395.2\" stroke=\"#E94560\" stroke-width=\"1.2\" stroke-opacity=\"0.311\" /><line x1=\"251.8\" y1=\"88.0\" x2=\"91.7\" y2=\"284.3\" stroke=\"#E94560\" stroke-width=\"1.2\" stroke-opacity=\"0.311\" /><line x1=\"321.9\" y1=\"104.8\" x2=\"408.3\" y2=\"215.7\" stroke=\"#E94560\" stroke-width=\"1.2\" stroke-opacity=\"0.311\" /><line x1=\"321.9\" y1=\"104.8\" x2=\"375.5\" y2=\"352.4\" stroke=\"#E94560\" stroke-width=\"1.2\" stroke-opacity=\"0.311\" /><line x1=\"321.9\" y1=\"104.8\" x2=\"248.2\" y2=\"412.0\" stroke=\"#E94560\" stroke-width=\"1.2\" stroke-opacity=\"0.311\" /><line x1=\"321.9\" y1=\"104.8\" x2=\"122.2\" y2=\"349.6\" stroke=\"#E94560\" stroke-width=\"1.2\" stroke-opacity=\"0.311\" /><line x1=\"377.8\" y1=\"150.4\" x2=\"407.5\" y2=\"287.8\" stroke=\"#E94560\" stroke-width=\"1.2\" stroke-opacity=\"0.311\" /><line x1=\"377.8\" y1=\"150.4\" x2=\"318.6\" y2=\"396.7\" stroke=\"#E94560\" stroke-width=\"1.2\" stroke-opacity=\"0.311\" /><line x1=\"377.8\" y1=\"150.4\" x2=\"178.1\" y2=\"395.2\" stroke=\"#E94560\" stroke-width=\"1.2\" stroke-opacity=\"0.311\" /><line x1=\"377.8\" y1=\"150.4\" x2=\"91.7\" y2=\"284.3\" stroke=\"#E94560\" stroke-width=\"1.2\" stroke-opacity=\"0.311\" /><line x1=\"408.3\" y1=\"215.7\" x2=\"375.5\" y2=\"352.4\" stroke=\"#E94560\" stroke-width=\"1.2\" stroke-opacity=\"0.311\" /><line x1=\"408.3\" y1=\"215.7\" x2=\"248.2\" y2=\"412.0\" stroke=\"#E94560\" stroke-width=\"1.2\" stroke-opacity=\"0.311\" /><line x1=\"408.3\" y1=\"215.7\" x2=\"122.2\" y2=\"349.6\" stroke=\"#E94560\" stroke-width=\"1.2\" stroke-opacity=\"0.311\" /><line x1=\"407.5\" y1=\"287.8\" x2=\"318.6\" y2=\"396.7\" stroke=\"#E94560\" stroke-width=\"1.2\" stroke-opacity=\"0.311\" /><line x1=\"407.5\" y1=\"287.8\" x2=\"178.1\" y2=\"395.2\" stroke=\"#E94560\" stroke-width=\"1.2\" stroke-opacity=\"0.311\" /><line x1=\"407.5\" y1=\"287.8\" x2=\"91.7\" y2=\"284.3\" stroke=\"#E94560\" stroke-width=\"1.2\" stroke-opacity=\"0.311\" /><line x1=\"375.5\" y1=\"352.4\" x2=\"248.2\" y2=\"412.0\" stroke=\"#E94560\" stroke-width=\"1.2\" stroke-opacity=\"0.311\" /><line x1=\"375.5\" y1=\"352.4\" x2=\"122.2\" y2=\"349.6\" stroke=\"#E94560\" stroke-width=\"1.2\" stroke-opacity=\"0.311\" /><line x1=\"318.6\" y1=\"396.7\" x2=\"178.1\" y2=\"395.2\" stroke=\"#E94560\" stroke-width=\"1.2\" stroke-opacity=\"0.311\" /><line x1=\"318.6\" y1=\"396.7\" x2=\"91.7\" y2=\"284.3\" stroke=\"#E94560\" stroke-width=\"1.2\" stroke-opacity=\"0.311\" /><line x1=\"248.2\" y1=\"412.0\" x2=\"122.2\" y2=\"349.6\" stroke=\"#E94560\" stroke-width=\"1.2\" stroke-opacity=\"0.311\" /><line x1=\"178.1\" y1=\"395.2\" x2=\"91.7\" y2=\"284.3\" stroke=\"#E94560\" stroke-width=\"1.2\" stroke-opacity=\"0.311\" />\n  </g>\n  <!-- Vòng hào quang trung tâm -->\n  <circle cx=\"250\" cy=\"250\" r=\"72.9\" fill=\"none\" stroke=\"#16213E\" stroke-dasharray=\"4 6\" stroke-width=\"1.5\" opacity=\"0.6\"/>\n  <circle cx=\"250\" cy=\"250\" r=\"32.4\" fill=\"#E94560\" opacity=\"0.25\" filter=\"url(#glow)\"/>\n  <circle cx=\"250\" cy=\"250\" r=\"8\" fill=\"#FFFFFF\" filter=\"url(#glow)\"/>\n  <!-- Nơ-ron vệ tinh -->\n  <circle cx=\"92.5\" cy=\"212.2\" r=\"4.0\" fill=\"#FFD700\" filter=\"url(#glow)\" /><circle cx=\"124.5\" cy=\"147.6\" r=\"6.2\" fill=\"#FF4500\" filter=\"url(#glow)\" /><circle cx=\"181.4\" cy=\"103.3\" r=\"8.2\" fill=\"#00FFFF\" filter=\"url(#glow)\" /><circle cx=\"251.8\" cy=\"88.0\" r=\"8.2\" fill=\"#7FFF00\" filter=\"url(#glow)\" /><circle cx=\"321.9\" cy=\"104.8\" r=\"6.1\" fill=\"#FF1493\" filter=\"url(#glow)\" /><circle cx=\"377.8\" cy=\"150.4\" r=\"4.0\" fill=\"#9400D3\" filter=\"url(#glow)\" /><circle cx=\"408.3\" cy=\"215.7\" r=\"3.7\" fill=\"#00FA9A\" filter=\"url(#glow)\" /><circle cx=\"407.5\" cy=\"287.8\" r=\"5.5\" fill=\"#FFD700\" filter=\"url(#glow)\" /><circle cx=\"375.5\" cy=\"352.4\" r=\"7.8\" fill=\"#FF4500\" filter=\"url(#glow)\" /><circle cx=\"318.6\" cy=\"396.7\" r=\"8.4\" fill=\"#00FFFF\" filter=\"url(#glow)\" /><circle cx=\"248.2\" cy=\"412.0\" r=\"6.8\" fill=\"#7FFF00\" filter=\"url(#glow)\" /><circle cx=\"178.1\" cy=\"395.2\" r=\"4.5\" fill=\"#FF1493\" filter=\"url(#glow)\" /><circle cx=\"122.2\" cy=\"349.6\" r=\"3.5\" fill=\"#9400D3\" filter=\"url(#glow)\" /><circle cx=\"91.7\" cy=\"284.3\" r=\"4.9\" fill=\"#00FA9A\" filter=\"url(#glow)\" />\n  <!-- Chú thích số hóa -->\n  <text x=\"250\" y=\"465\" text-anchor=\"middle\" fill=\"#FFFFFF\" font-family=\"monospace\" font-size=\"12\" letter-spacing=\"2\">NEXUS ARTIFACT #134</text>\n  <text x=\"250\" y=\"482\" text-anchor=\"middle\" fill=\"#E94560\" font-family=\"monospace\" font-size=\"9\" opacity=\"0.8\">EPOCH #152 | COHERENCE R=75.0%</text>\n</svg>",
+    "attributes": [
+        {
+            "trait_type": "Generation Epoch",
+            "value": 152
+        },
+        {
+            "trait_type": "Tier",
+            "value": "Mảnh Toàn Ảnh Indra (Indra Fragment)"
+        },
+        {
+            "trait_type": "Decision Phase",
+            "value": 0.5375
+        },
+        {
+            "trait_type": "Kuramoto Coherence",
+            "value": "75.00%"
+        },
+        {
+            "trait_type": "Wisdom Root",
+            "value": "Tri thức chân chính không thiên lệch..."
+        },
+        {
+            "trait_type": "Raffle Tickets Granted",
+            "value": 3
+        },
+        {
+            "trait_type": "Raffle Ticket ID",
+            "value": "TICKET-EP152-A134-0x9e90a5"
+        }
+    ],
+    "cryptographic_proof": {
+        "signature": "0x9e90a592c6eff9207714bbeff1bf46baa79a3feb76d6799fc15cc6dd0b75f443",
+        "merkle_leaf": "0xa9f980b3a22612394193c489ab1f3c9aff42fec92fd0ca34e5ee96c7dc1727fc",
+        "origin_canon": "100048777766367/nexus-forge",
+        "verifiable_at": "https://github.com/100048777766367/nexus-forge/tree/main/synapses"
+    },
+    "raffle_entitlement": {
+        "ticket_id": "TICKET-EP152-A134-0x9e90a5",
+        "ticket_count": 3,
+        "status": "Eligible_For_Nexus_Lottery"
+    },
+    "image_url": "https://raw.githubusercontent.com/100048777766367/nexus-forge/main/catalog/artifact_134.svg"
+}
