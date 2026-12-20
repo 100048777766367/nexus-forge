@@ -1239,8 +1239,16 @@
             "raffle_ticket_id": "TICKET-EP173-A155-0xdacb73",
             "meta_uri": "catalog/artifact_155.json",
             "status": "Available_For_Patronage"
+        },
+        {
+            "id": 156,
+            "name": "Kỷ Vật Thập Tứ Vô Úy (Sovereign Relic) #156",
+            "tier_price_usd": 1.0,
+            "raffle_ticket_id": "TICKET-EP175-A156-0x618ec9",
+            "meta_uri": "catalog/artifact_156.json",
+            "status": "Available_For_Patronage"
         }
     ],
-    "total_minted": 155,
+    "total_minted": 156,
     "vault_network": "Base"
 }
