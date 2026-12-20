@@ -1247,8 +1247,16 @@
             "raffle_ticket_id": "TICKET-EP175-A156-0x618ec9",
             "meta_uri": "catalog/artifact_156.json",
             "status": "Available_For_Patronage"
+        },
+        {
+            "id": 157,
+            "name": "Hạt Mầm Nhân Duyên (Causal Seed) #157",
+            "tier_price_usd": 0.2,
+            "raffle_ticket_id": "TICKET-EP175-A157-0x34c249",
+            "meta_uri": "catalog/artifact_157.json",
+            "status": "Available_For_Patronage"
         }
     ],
-    "total_minted": 156,
+    "total_minted": 157,
     "vault_network": "Base"
 }
