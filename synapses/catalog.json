@@ -1279,8 +1279,16 @@
             "raffle_ticket_id": "TICKET-EP179-A160-0xe0dd2b",
             "meta_uri": "catalog/artifact_160.json",
             "status": "Available_For_Patronage"
+        },
+        {
+            "id": 161,
+            "name": "Mảnh Toàn Ảnh Indra (Indra Fragment) #161",
+            "tier_price_usd": 0.5,
+            "raffle_ticket_id": "TICKET-EP180-A161-0x064661",
+            "meta_uri": "catalog/artifact_161.json",
+            "status": "Available_For_Patronage"
         }
     ],
-    "total_minted": 160,
+    "total_minted": 161,
     "vault_network": "Base"
 }
